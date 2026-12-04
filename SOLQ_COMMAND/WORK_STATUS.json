@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "tasks": [
     {"id":"P0-03","owner":"GUARD","action":"REVIEW","status":"PASS","requiresApproval":false,"reasonCode":"EVIDENCE_REUSED"},
     {"id":"P0-04-T01","owner":"SENTINEL","action":"TEST","status":"PASS","requiresApproval":true,"reasonCode":"SEALED_RESULT_REUSED"},
@@ -16,6 +16,7 @@
     {"id":"WIN-W04","owner":"AUTO","action":"TEST","status":"FAIL","requiresApproval":true,"reasonCode":"HISTORICAL_RESULT_RETAINED"},
     {"id":"WIN-S4U","owner":"AUTO","action":"REVIEW","status":"BLOCKED","requiresApproval":true,"reasonCode":"REGISTRATION_CAUSE_UNCONFIRMED"},
     {"id":"LEDGER-REVIEW","owner":"AUTO","action":"LEDGER_REVIEW","status":"READY","requiresApproval":false,"reasonCode":"READ_ONLY_INSPECTION"},
-    {"id":"OPS-RELEASE","owner":"CORE","action":"DEPLOY","status":"BLOCKED","requiresApproval":true,"reasonCode":"OPERATIONAL_NO_GO"}
+    {"id":"OPS-RELEASE","owner":"CORE","action":"DEPLOY","status":"BLOCKED","requiresApproval":true,"reasonCode":"OPERATIONAL_NO_GO"},
+    {"id":"SOLQ-AIPORTAL-LAUNCH-10","owner":"IRIS","action":"REVIEW","status":"BLOCKED","requiresApproval":false,"reasonCode":"NATIVE_SPECIALIST_DISPATCH_BLOCKED"}
   ]
 }
