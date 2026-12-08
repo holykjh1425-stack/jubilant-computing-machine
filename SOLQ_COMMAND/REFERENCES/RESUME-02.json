@@ -1,0 +1,10 @@
+{
+  "work_id": "SOLQ-COMMAND-NOTION-RESUME-02",
+  "request_id": "RESUME-02-ONCE-01",
+  "memory_reference": "SOLQ-MEM-RESUME-02",
+  "scope": "supervised synthetic read-only file verification",
+  "result_sha256": "52a520be7e085caa5093d70547fec5ef5d3e0f6a88476d0422d4943c46770338",
+  "artifact_label": "BRIDGE-12 control.py",
+  "result": "PASS reported in execution receipt and independent read review",
+  "release": "NO-GO"
+}
